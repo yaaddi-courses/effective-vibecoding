@@ -1,0 +1,31 @@
+section,deck,pack,level,keywords,terms,kind,main_card_id
+Foundations,"What ""Vibecoding"" Actually Means",What does vibecoding mean?,1,Vibecoding,Vibecoding,teach,2
+Foundations,"A Different Job: Director, Not Typist",What is your new job when vibecoding?,1,What is your new job when vibecoding?,,teach,7
+Foundations,What Agents Are Genuinely Good At,Pick tasks agents are genuinely good at.,1,Boilerplate,Boilerplate,teach,12
+Foundations,Where Agents Still Fall Short,Pick weaknesses agents still have.,1,Repo,Repo,teach,17
+Setting Up for Success,Project Context Files,What does a project context file do?,1,CLAUDE.md,CLAUDE.md,teach,22
+Setting Up for Success,Scoping a Task Before You Ask,"Why decide ""done"" before asking?",1,"Why decide ""done"" before asking?",,teach,27
+Setting Up for Success,Breaking Big Asks Into Small Steps,Why break a big ask into small steps?,1,Why break a big ask into small steps?,,teach,32
+Prompting Well,Being Specific Without Over-Specifying,What is the goal of a well-specified request?,1,What is the goal of a well-specified request?,,teach,37
+Prompting Well,Showing an Example Instead of a Rule,What often communicates a pattern faster than a rule?,2,What often communicates a pattern faster than a rule?,,teach,42
+Prompting Well,Asking for a Plan First,Why ask for a plan before code?,2,Why ask for a plan before code?,,teach,47
+Prompting Well,Correcting an Agent Mid-Task,Best way to fix a drifting agent?,2,Best way to fix a drifting agent?,,teach,52
+Working With What It Writes,"Never Trust, Always Verify",How should you treat generated code?,2,How should you treat generated code?,,teach,57
+Working With What It Writes,Reading a Diff Like a Reviewer,How should you read an agent diff?,2,Diff,Diff,teach,62
+Working With What It Writes,Running and Testing the Result Yourself,Looking right and actually ___ are different things.,2,Looking right and actually ___ are different things.,,teach,67
+Working With What It Writes,Spotting a Confident Hallucination,What is a hallucination in this context?,2,Hallucination,Hallucination,teach,72
+Staying Safe and in Control,Reversible vs. Irreversible Actions,Which action deserves more caution?,3,Version control,Version control,teach,77
+Staying Safe and in Control,Reversible vs. Irreversible Actions,Where do risky changes belong?,3,Branch,Branch,teach,196
+Staying Safe and in Control,Reversible vs. Irreversible Actions,What does force-push do to history?,3,Force-push,Force-push,teach,201
+Staying Safe and in Control,Sandboxing and Permissions,How much access should an agent get?,3,How much access should an agent get?,,teach,82
+Staying Safe and in Control,Committing in Small Steps While Vibecoding,What does frequent committing give you?,3,Commit,Commit,teach,87
+Staying Safe and in Control,Knowing When to Take Back the Wheel,When should you take back the wheel?,3,When should you take back the wheel?,,teach,92
+Working Together,Pair-Programming With an Agent,How should you think of an agent while pairing?,3,How should you think of an agent while pairing?,,teach,97
+Working Together,Using an Agent for Code Review,What is an agent code review good for?,3,What is an agent code review good for?,,teach,102
+Working Together,Delegating Research vs. Delegating Implementation,What should you be clear about when delegating?,4,What should you be clear about when delegating?,,teach,107
+Common Pitfalls,Losing the Thread in a Long Session,What can happen over a long session?,4,Losing the thread,Losing the thread,teach,112
+Common Pitfalls,Over-Trusting a Confident Tone,A confident ___ does not prove an answer correct.,4,A confident ___ does not prove an answer correct.,,teach,117
+Common Pitfalls,Letting Scope Creep In,What is scope creep in this context?,4,Scope creep,Scope creep,teach,122
+Leveling Up,Building Reusable Prompts and Playbooks,What to do with a working prompt?,4,Prompt,Prompt,teach,127
+Leveling Up,Knowing When Not to Vibecode,When might you skip vibecoding entirely?,4,When might you skip vibecoding entirely?,,teach,132
+Review,Recap: Key Terms,Recap pack 30,4,Boilerplate|Repo|CLAUDE.md|Hallucination|Losing the thread|Scope creep|Prompt|Force-push,,review,206
