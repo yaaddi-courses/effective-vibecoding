@@ -1,6 +1,6 @@
 # What vibecoding is and where it helps
 
-**Covers:** Vibecoding, AI, API, Boilerplate
+**Covers:** Vibecoding, AI, API, Boilerplate, agent, model, deploy, agents, models, deploys, deploying, deployed
 
 ## Directing instead of typing {#overview}
 Programming used to mean writing every line yourself. Now there is another way: you describe what you want in plain language, and an assistant writes the code. You still decide what to build, and you still answer for the result. What changes is how your time is spent: less on typing, more on directing and checking.
@@ -10,7 +10,7 @@ In this article, we will look at the term itself, at the technology behind it, a
 ## Vibecoding {#vibecoding}
 Vibecoding is building software by telling an AI coding agent what you want in everyday words, and then reviewing and steering what it produces. The word became popular in early 2025, after the researcher Andrej Karpathy described a style of working where you "give in to the vibes" and let the assistant write most of the code.
 
-In practice there are two versions. The careless one accepts whatever the agent writes and moves on. That is fine for a throwaway experiment and falls apart on anything that matters. The disciplined one keeps you in charge: you set the goal, you read what changed, you run it, and you decide what to keep. This course teaches the second version.
+In practice there are two versions. The careless one accepts whatever the agent writes and moves on. That is fine for a throwaway experiment and falls apart on anything that matters. The disciplined one keeps you in charge: you set the goal, you read what changed, you run it, and you decide what to keep. This course teaches the second version. That disciplined version is now also widely called "agentic engineering".
 
 ## AI {#ai}
 AI, short for artificial intelligence, is software that does tasks which normally need human judgment, such as understanding language, spotting patterns or writing text. The agents used in vibecoding are built on a large language model, a system trained on huge amounts of text and code to predict what comes next.
@@ -26,6 +26,15 @@ APIs matter in vibecoding for two reasons. They are a place where an agent saves
 Boilerplate is repetitive, predictable code that nearly every project needs: setting up folders, reading settings, wiring a standard form, adding the usual test scaffolding. It takes little creativity, but it takes time, and it is easy to get slightly wrong.
 
 This is where agents shine. The pattern is common in their training data, the result is easy to check, and a mistake costs little. So hand the boilerplate to the agent, and keep your own attention for the parts that need judgment, such as what the product should actually do.
+
+## Agent {#agent}
+A plain chatbot answers and stops. An agent acts, looks at what happened and decides what to do next, such as running your program and fixing the error it sees. That makes it powerful and also means a wrong assumption can spread across several files before you notice.
+
+## Model {#model}
+The same coding tool often lets you choose between models. A stronger model tends to handle tricky bugs and large changes better, while a faster one is fine for small edits. Switching models does not replace a clear request.
+
+## Deploy {#deploy}
+Running an app on your own computer is not the same as deploying it. Once deployed, mistakes reach real people and real data. Test first, and make sure you know how to go back to the previous version.
 
 ## A worked example {#example}
 Say you want a small tool that shows the weather for a city. Let's see how the work divides.

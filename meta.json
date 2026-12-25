@@ -4,7 +4,7 @@
   "description": "How to direct an AI coding agent well: scoping tasks, prompting clearly, reviewing what it writes, and staying safely in control the whole time.",
   "image": "cover.png",
   "file": "effective-vibecoding.zip",
-  "version": "1.1.6",
+  "version": "1.2.0",
   "tags": [
     "ai",
     "programming",
@@ -56,6 +56,11 @@
       "version": "1.1.6",
       "date": "2026-11-12",
       "notes": "Reviewed with Haiku: main cards now teach what their previews name, clearer prompts, a contradicting answer and an ambiguous blank fixed."
+    },
+    {
+      "version": "1.2.0",
+      "date": "2026-12-25",
+      "notes": "Corrects git advice and overstated claims, and makes quiz answers harder to guess."
     }
   ],
   "toc": [

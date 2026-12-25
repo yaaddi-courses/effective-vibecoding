@@ -1,9 +1,9 @@
 # Keeping an agent on track
 
-**Covers:** Prompt, Prompting, Scope creep, Losing the thread
+**Covers:** Prompt, Prompting, Scope creep, Losing the thread, context, refactor, permission, refactors, permissions, refactoring
 
 ## A fast, literal helper {#overview}
-Think of an agent as a very fast assistant who takes you at your word. That is its strength, and also its risk. If your instructions are vague, it fills the gaps with guesses. If they are broad, it may do more than you wanted. And in a long conversation, it may quietly stop following rules you set at the start. Let's look at how to write instructions that work, and at the two ways a session tends to drift.
+Think of an agent as a very fast assistant who takes you at your word. That is its strength, and also its risk. If your instructions are vague, it fills the gaps with guesses. If they are broad, it may do more than you wanted. And in a long conversation, it may quietly stop following rules you set at the start. Here is how to write instructions that work, and how a session drifts.
 
 ## Prompt {#prompt}
 A prompt is what you tell the agent, written in plain language. In vibecoding it does the job that code does in ordinary programming: it is how you say what should happen. A good one has four parts: a goal, the context the agent needs, the limits it must respect, and a way to tell when the job is done.
@@ -31,6 +31,15 @@ Here is something that surprises many people. In a long session, the agent can s
 
 You will notice it when the agent repeats a mistake you already corrected, forgets a naming rule, or contradicts an earlier decision. The fixes are simple. Restate the key rules, put the lasting ones in the project's rules file, and when a session gets long, start a new one with a short summary of where you stand.
 
+## Context {#context}
+The context is everything the agent can see right now. Beyond that, it knows only what it learned in training. It has not seen a file it never opened or a decision you made in your head. The space is limited, so long sessions fill up and early details can be dropped or overlooked.
+
+## Refactor {#refactor}
+Renaming a confusing function or splitting a very long one are refactors. Ask for them separately from new features, so that if behaviour changes you know something went wrong. Run the tests before and after.
+
+## Permission {#permission}
+Many coding agents ask before risky actions, and you can often allow some of them in advance. Read the command before you approve it. Be most careful with anything that deletes files, changes a database, spends money or sends something outside your computer. Some agents run many actions without asking, using an automated safety check instead (Claude Code calls this auto mode). Know which mode you are in.
+
 ## A worked example {#example}
 Say you ask, "Add a dark mode." When the agent finishes, you check the changes.
 
@@ -42,7 +51,7 @@ Say you ask, "Add a dark mode." When the agent finishes, you check the changes.
 
 A better first instruction would have been: "Add a dark mode toggle. Change only `theme.js`, `App.js` and `styles.css`. Use single quotes. Do not rename anything. Show a plan first."
 
-See what that prompt does? It names the files, limits the changes, repeats the style rule and asks for a plan. It takes 20 seconds to write and saves a long review.
+See what that prompt does? It names the files, limits the changes, repeats the style rule and asks for a plan. It saves a long review.
 
 ## A common mistake {#mistake}
 A common slip is trying to rescue a drifting session by arguing with the agent for another hour. A long, confused chat only makes things worse. Stop, write the current state and the rules in a few lines, and begin a new session. Another slip is writing a very long prompt full of small rules. A short, clear one with an example works better.

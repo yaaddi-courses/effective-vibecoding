@@ -1,6 +1,6 @@
 # Version control as an undo button
 
-**Covers:** Version control, Branch, Commit, Force-push, Force push
+**Covers:** Version control, Branch, Commit, Force-push, Force push, checkpoint, revert, merge, checkpoints, merges, branches
 
 ## Why you want an undo for the whole session {#overview}
 Imagine an agent changes thirty files in one request, and you do not like the result. Undoing that by hand is slow. And if you have already built more on top of it, it is nearly impossible. What you want is an undo button for the entire project, and that is exactly what version control gives you. In this article, we look at how it works and at a few habits that make it fit well with an agent.
@@ -28,6 +28,15 @@ It has legitimate uses, but on a branch that other people use it is dangerous, b
 ## Force push {#force-push-spaced}
 You will also see the spelling without the hyphen. It means the same thing and carries the same risk. Whenever you see a request to "force" a push, treat it as a signal to stop and think.
 
+## Checkpoint {#checkpoint}
+Some coding tools make checkpoints automatically before they edit files. These are handy but limited: they may not undo what a command did, such as deleting data. A commit is the checkpoint you control.
+
+## Revert {#revert}
+Reverting means undoing an earlier change. Because `git revert` does this by adding a commit, the history stays intact and others can see what was undone and why. That makes it safer on shared branches than rewriting history.
+
+## Merge {#merge}
+You might let an agent work on its own branch and merge it only after you have checked the result. If both branches changed the same lines, Git reports a conflict and you decide which version to keep.
+
 ## A worked example {#example}
 Here is a safe routine for one agent session:
 
@@ -45,7 +54,7 @@ git diff main
 Now let's compare two endings.
 
 1. **It went well.** You review `git diff main`, run the tests and merge the branch. The history shows each small step.
-2. **It went badly.** The agent broke the layout in the third step. You go back to the second commit with `git reset --hard HEAD~1` and lose only one step. If you had not committed yet, you would delete the branch and start over, with nothing lost on main.
+2. **It went badly.** The agent broke the layout in the third step. If you have not committed the broken step, `git reset --hard` puts the edited files back to the second commit (brand-new files stay until you remove them). If you already committed it, `git reset --hard HEAD~1` does the same. Either way you lose only one step.
 
 Without version control, the second ending means trying to remember what the agent changed. With it, the undo takes a few seconds.
 

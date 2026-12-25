@@ -1,6 +1,6 @@
 # Checking what an agent produces
 
-**Covers:** Diff, Hallucination
+**Covers:** Diff, Hallucination, test, edge case, linter, code review, tests, edge cases, testing, tested, diffs, hallucinate, hallucinated
 
 ## A strong first draft, never a final answer {#overview}
 When an agent hands back its work, it looks finished, and that is exactly the trap. The code reads well, the explanation sounds sure of itself, and it is tempting to say "great, thanks" and move on. But plausible and correct are two different things. In this article, you will learn two habits that close the gap: reading exactly what changed, and spotting things the agent made up. Both take a few minutes, and between them they prevent most of the expensive surprises.
@@ -16,6 +16,18 @@ Now the second habit. Sometimes an AI model states something with complete confi
 In code, you will meet it as a method name that sounds perfectly natural but is not in the library, a wrong version number, or a reference to a file your project does not have. Here is the part that catches people out: the tone gives no clue. A hallucinated answer sounds exactly as sure as a correct one.
 
 So the defense is simple. Check anything you cannot already verify. Run the code, look in the official documentation, or ask the tool for its help text. And when a call fails with "no such attribute", suspect a hallucination before you suspect your own setup.
+
+## Test {#test}
+An automated test can be run again after every change, in seconds. Ask the agent to write one for the behaviour you care about, and read what it asserts. A passing test proves only the cases it checks.
+
+## Edge case {#edge-case}
+Code often works for the normal example and fails at the edges. Name the edge cases in your request, or ask the agent to list them before it writes anything. Then try a few yourself.
+
+## Linter {#linter}
+A linter can catch an unused variable or a misspelled name in a moment. It does not know what you meant the program to do, so it complements tests rather than replacing them. Ask the agent to run it after making changes.
+
+## Code review {#code-review}
+With an agent, you are the reviewer. Look for changes you did not ask for, removed checks and passwords written into files. If a change is too large to read, ask for it in smaller pieces.
 
 ## A worked example {#example}
 Let's go through a real-looking case together. An agent adds code to read a web service's reply, and the diff shows this:

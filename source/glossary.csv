@@ -1,7 +1,7 @@
 term,definition,link,introduced_by_card_id,article
 Vibecoding,"Directing an AI coding agent in plain natural language to build software — describing the outcome you want and reviewing what it produces, instead of typing every line yourself.",,1,vibecoding-basics#vibecoding
-Prompt,"The natural-language instructions you type to tell an agent what to do — vibecoding's equivalent of writing code, but in plain English. A good prompt gives enough detail to avoid guessing, without spelling out every line yourself.",,126,keeping-an-agent-on-track#prompt
-CLAUDE.md,"A project file (sometimes named AGENTS.md instead) that you write once, upfront, listing your codebase's conventions and rules, so an AI agent doesn't have to guess them fresh on every task.",https://docs.claude.com/en/docs/claude-code/memory,21,project-files-agents-read#claude-md
+Prompt,"The natural-language instructions you type to tell an agent what to do — vibecoding's equivalent of writing code, but in plain English. A good prompt gives enough detail to avoid guessing, without spelling out every line yourself.",,251,keeping-an-agent-on-track#prompt
+CLAUDE.md,"A project file that you write once, upfront, listing your codebase's conventions and rules, so an AI agent doesn't have to guess them fresh on every task. AGENTS.md is the open cross-agent standard (under the Linux Foundation's AAIF) that Claude Code also reads as a fallback.",https://code.claude.com/docs/en/memory,21,project-files-agents-read#claude-md
 Boilerplate,"Repetitive, predictable code every project needs (setup, config, standard structure) that takes no real creative thought to write — exactly the kind of grunt work AI agents handle well.",,11,vibecoding-basics#boilerplate
 Diff,"The exact set of changes — lines added, removed, or edited — an agent made to your code, shown side by side so you can review precisely what changed before accepting it.",,61,checking-what-an-agent-produces#diff
 Hallucination,"When an AI agent states something false as if it were fact — like a function, flag, or API that doesn't actually exist — sounding just as confident as it would if it were right.",,71,checking-what-an-agent-produces#hallucination
@@ -17,7 +17,7 @@ API,Application programming interface: a defined way for one program to ask anot
 APIs,Application programming interfaces: defined ways for one program to ask another for something.,,,vibecoding-basics#api
 README.md,The Markdown file at the top of a project that explains what it is and how to use it.,,,project-files-agents-read#readme-md
 AGENTS.md,A Markdown file of instructions that tells AI coding agents how to work in a project.,https://agents.md/,,project-files-agents-read#agents-md
-CLAUDE,"CLAUDE.md, the instructions file that Claude Code reads at the start of every session.",https://docs.claude.com/en/docs/claude-code/memory,,project-files-agents-read#claude
+CLAUDE,"CLAUDE.md, the instructions file that Claude Code reads at the start of every session.",https://code.claude.com/docs/en/memory,,project-files-agents-read#claude
 README,A file at the top of a project that explains what it is and how to use it.,,24,project-files-agents-read#readme
 LICENSE,"A file stating the legal terms under which others may use, copy and change the project's code.",,24,project-files-agents-read#license
 Prompting,Writing instructions and context for an AI model so it produces the result you want.,,126,keeping-an-agent-on-track#prompting
@@ -25,3 +25,57 @@ Prompts,The instructions and context you give an AI model to get a response.,,12
 Hallucinations,"Confident but false or invented output from an AI model, such as a function or flag that does not exist.",,71,checking-what-an-agent-produces#hallucination
 Commits,"Saved snapshots of a project's changes in version control, each with a message.",,87,undo-buttons-version-control#commit
 Force push,"Pushing that overwrites the remote branch's history with yours, which can destroy teammates' work.",https://git-scm.com/docs/git-push,201,undo-buttons-version-control#force-push-spaced
+agent,"An AI tool that works toward a goal in steps: it can read files, edit them and run commands, then check the results.",https://www.anthropic.com/research/building-effective-agents,1,vibecoding-basics#agent
+agents,"An AI tool that works toward a goal in steps: it can read files, edit them and run commands, then check the results.",https://www.anthropic.com/research/building-effective-agents,2,vibecoding-basics#agent
+model,The trained AI program that writes the text and code. The agent is the tool around it that reads files and runs commands.,https://developers.google.com/machine-learning/glossary#model,33,vibecoding-basics#model
+models,The trained AI program that writes the text and code. The agent is the tool around it that reads files and runs commands.,https://developers.google.com/machine-learning/glossary#model,27,vibecoding-basics#model
+deploy,To put a new version of your software where its real users can use it.,https://en.wikipedia.org/wiki/Software_deployment,146,vibecoding-basics#deploy
+deploys,To put a new version of your software where its real users can use it.,https://en.wikipedia.org/wiki/Software_deployment,22,vibecoding-basics#deploy
+context,"Everything the agent can currently see: your messages, the files it has read, command output and its instructions.",https://docs.anthropic.com/en/docs/build-with-claude/context-windows,17,keeping-an-agent-on-track#context
+refactor,"To restructure code so it is cleaner or easier to change, without changing what it does.",https://refactoring.com/,14,keeping-an-agent-on-track#refactor
+refactors,"To restructure code so it is cleaner or easier to change, without changing what it does.",https://refactoring.com/,12,keeping-an-agent-on-track#refactor
+permission,"Your approval for an action the agent wants to take, such as editing a file or running a command.",https://code.claude.com/docs/en/permissions,81,keeping-an-agent-on-track#permission
+permissions,"Your approval for an action the agent wants to take, such as editing a file or running a command.",https://code.claude.com/docs/en/permissions,81,keeping-an-agent-on-track#permission
+test,A check that runs your code and compares what it does with what you expect.,https://en.wikipedia.org/wiki/Software_testing,35,checking-what-an-agent-produces#test
+tests,A check that runs your code and compares what it does with what you expect.,https://en.wikipedia.org/wiki/Software_testing,22,checking-what-an-agent-produces#test
+edge case,"An unusual or extreme input or situation, such as an empty list, a huge file or a name with an apostrophe.",https://en.wikipedia.org/wiki/Edge_case,66,checking-what-an-agent-produces#edge-case
+edge cases,"An unusual or extreme input or situation, such as an empty list, a huge file or a name with an apostrophe.",https://en.wikipedia.org/wiki/Edge_case,61,checking-what-an-agent-produces#edge-case
+linter,A tool that reads code without running it and points out likely mistakes and style problems.,https://en.wikipedia.org/wiki/Lint_(software),136,checking-what-an-agent-produces#linter
+code review,Reading a change carefully to find problems before accepting it.,https://google.github.io/eng-practices/review/,101,checking-what-an-agent-produces#code-review
+checkpoint,A saved state you can return to if later changes go wrong.,https://docs.anthropic.com/en/docs/claude-code/checkpointing,46,undo-buttons-version-control#checkpoint
+checkpoints,A saved state you can return to if later changes go wrong.,https://docs.anthropic.com/en/docs/claude-code/checkpointing,200,undo-buttons-version-control#checkpoint
+revert,"To undo an earlier change. In Git, git revert does this by adding a new commit that reverses an old one.",https://git-scm.com/docs/git-revert,79,undo-buttons-version-control#revert
+merge,To combine the changes from one branch into another.,https://git-scm.com/docs/git-merge,196,undo-buttons-version-control#merge
+merges,To combine the changes from one branch into another.,https://git-scm.com/docs/git-merge,201,undo-buttons-version-control#merge
+least privilege,"Giving a person or tool only the access its task needs, and nothing more.",https://en.wikipedia.org/wiki/Principle_of_least_privilege,81,staying-safe-with-an-agent#least-privilege
+playbook,"A saved, reusable set of prompts and steps for a kind of task you do again.",,127,project-files-agents-read#playbook
+prompt injection,"Text in something the model reads, such as a web page or file, that tries to change what it does.",https://genai.owasp.org/llmrisk/llm01-prompt-injection/,252,staying-safe-with-an-agent#prompt-injection
+slopsquatting,"Publishing a harmful package under a name that AI tools tend to invent, so that someone installs it.",https://arxiv.org/abs/2406.10279,258,staying-safe-with-an-agent#slopsquatting
+Git,The most common version control tool: it saves the history of a project.,,86,words-around-code#git
+repository,The folder that holds a project and its whole history. Often shortened to repo.,,17,project-files-agents-read#repo
+package,A ready-made bundle of code that you install and use in your project.,,257,words-around-code#package
+packages,Ready-made bundles of code that you install and use in your project.,,258,words-around-code#package
+library,A collection of ready-made code that your program calls to do a job.,,188,words-around-code#library
+Markdown,"A plain-text way to add headings, lists and code blocks to a file.",,21,words-around-code#markdown
+compiler,A program that turns source code into a form a computer can run.,,136,words-around-code#compiler
+bug,A mistake in a program that makes it behave wrongly.,,66,words-around-code#bug
+bugs,Mistakes in a program that make it behave wrongly.,,57,words-around-code#bug
+method,"A function that belongs to an object, such as response.json().",,71,words-around-code#method
+runtime,"The time when a program is running, as opposed to being written or built.",,154,words-around-code#runtime
+production,The live version of your software that real users rely on.,,76,where-software-runs#production
+database,An organised store of data that programs read and change.,,76,where-software-runs#database
+server,A computer or program that answers requests from other programs.,,76,where-software-runs#server
+sandbox,A closed space that limits what a program can reach.,,81,where-software-runs#sandbox
+auto mode,A Claude Code mode where a safety check reviews actions instead of asking you each time.,,82,where-software-runs#auto-mode
+context file,A file of lasting project rules that an agent reads at the start of its work.,,22,where-software-runs#context-file
+pseudocode,"A rough description of code in plain words, not a real programming language.",,38,where-software-runs#pseudocode
+conflict,When two sets of changes touch the same lines and Git cannot choose.,,164,where-software-runs#conflict
+refactoring,"Restructuring code so it is cleaner, without changing what it does.",,14,keeping-an-agent-on-track#refactor
+testing,Running checks that compare what code does with what you expect.,,144,checking-what-an-agent-produces#test
+tested,Checked by running it and comparing the result with what you expect.,,65,checking-what-an-agent-produces#test
+diffs,Lists of exactly what changed between two versions of files.,,30,checking-what-an-agent-produces#diff
+deploying,Putting a new version of software where its real users can use it.,,57,vibecoding-basics#deploy
+deployed,Put where real users can use it.,,56,vibecoding-basics#deploy
+branches,Separate lines of work in the same project.,,,undo-buttons-version-control#branch
+hallucinate,To state something invented as if it were fact.,,164,checking-what-an-agent-produces#hallucination
+hallucinated,Invented by an AI model but stated as fact.,,71,checking-what-an-agent-produces#hallucination
