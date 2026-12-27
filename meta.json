@@ -4,7 +4,7 @@
   "description": "How to direct an AI coding agent well: scoping tasks, prompting clearly, reviewing what it writes, and staying safely in control the whole time.",
   "image": "cover.png",
   "file": "effective-vibecoding.zip",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "tags": [
     "ai",
     "programming",
@@ -66,6 +66,11 @@
       "version": "1.2.1",
       "date": "2026-12-25",
       "notes": "New, clearer deck pictures."
+    },
+    {
+      "version": "1.2.2",
+      "date": "2026-12-27",
+      "notes": "New deck picture."
     }
   ],
   "toc": [
